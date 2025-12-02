@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Examen - Mis tareas pendientes</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='css/main.css'>
+</head>
+
+<body>
+    <h1>Examen - Mis tareas pendientes</h1>
+
+    <div>
+        <input type="text" id="tarea" placeholder="Nueva tarea">
+        <select id="prioridad">
+            <option value="Alta">Alta</option>
+            <option value="Media">Media</option>
+            <option value="Baja">Baja</option>
+        </select>
+        <button onclick="agregar()">Agregar</button>
+    </div>
+
+    <h2>Pendientes (<span id="pendientes">0</span>)</h2>
+    <div id="lista-pendientes"></div>
+
+    <h2>Realizadas (<span id="realizadas">0</span>)</h2>
+    <div id="lista-realizadas"></div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
